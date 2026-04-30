@@ -1,4 +1,4 @@
-# Sorting Visualizer
+ Sorting Visualizer
 
 An interactive web application to visualize popular sorting algorithms through dynamic and animated visual representations.
 
